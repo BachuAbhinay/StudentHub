@@ -1,0 +1,10 @@
+{
+  "rules": {
+    "files": {
+      "$studentId": {
+        ".write": "auth != null && auth.uid === $studentId",
+        ".read": "auth != null"
+      }
+    }
+  }
+}
